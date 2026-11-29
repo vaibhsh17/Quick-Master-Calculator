@@ -125,6 +125,7 @@ Quick Master Calculator started as a learning project to explore HTML, CSS, and 
 
 ## 🌍 Real-World Applications
 </div>
+
 - Performing everyday mathematical calculations.
 - Solving basic and advanced mathematical expressions.
 - Practising scientific and trigonometric calculations
