@@ -87,9 +87,9 @@ Quick Master Calculator is a lightweight web-based scientific calculator that su
 </div>
 
 **Technology Purpose**:
-HTML5 - Structure and layout
-CSS3 - Styling and responsive design
-JavaScript (ES6) - Calculation logic and interactivity
+- HTML5 - Structure and layout
+- CSS3 - Styling and responsive design
+- JavaScript (ES6) - Calculation logic and interactivity
 
 <div align="center">
 
