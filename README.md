@@ -93,7 +93,7 @@ Quick Master Calculator is a lightweight web-based scientific calculator that su
 
 <div align="center">
 
-📂 Project Structure
+## 📂 Project Structure
 </div>
 
 ```
