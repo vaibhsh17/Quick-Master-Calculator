@@ -102,6 +102,7 @@ Quick-Master-Calculator/
 ├── calculator.html
 ├── calculator.css
 ├── calculator.js
+├── licence
 └── README.md
 ```
 
