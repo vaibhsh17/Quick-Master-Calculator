@@ -184,5 +184,7 @@ This project is maintained by - **[Vaibhav](https://github.com/vaibhsh17)**.
 
 <div align="center">
 
-Visit site & see calculator:
+Visit site & see calculator
 </div>
+
+site:
