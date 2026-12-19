@@ -187,4 +187,4 @@ This project is maintained by - **[Vaibhav](https://github.com/vaibhsh17)**.
 Visit site & see calculator
 </div>
 
-site:
+site: https://vaibhsh17.github.io/Quick-Master-Calculator/
