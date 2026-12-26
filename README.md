@@ -68,18 +68,18 @@ Quick Master Calculator is a lightweight web-based scientific calculator that su
 
 **📱 Responsive Design**
 
-- Desktop and laptop support
-- Tablet-friendly layout
-- Mobile-friendly interface
-- Adaptive calculator layout for smaller screens
+- Desktop and laptop support.
+- Tablet-friendly layout.
+- Mobile-friendly interface.
+- Adaptive calculator layout for smaller screens.
 
 **🎨 User Interface**
 
-- Clean and organized layout
-- Simple button arrangement
-- Interactive button effects
-- Readable calculation display
-- Consistent color theme
+- Clean and organized layout.
+- Simple button arrangement.
+- Interactive button effects.
+- Readable calculation display.
+- Consistent color theme.
 
 <div align="center">
 
@@ -184,7 +184,7 @@ This project is maintained by - **[Vaibhav](https://github.com/vaibhsh17)**.
 
 <div align="center">
 
-Visit site & see calculator
+## 👉🏻 Visit site & see calculator
 </div>
 
 site: https://vaibhsh17.github.io/Quick-Master-Calculator/
