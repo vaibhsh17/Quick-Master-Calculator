@@ -162,18 +162,18 @@ git clone https://github.com/vaibhsh17/Quick-Master-Calculator.git
 
 <div align="center">
 
-## 🤝 Contributions
-</div>
-
-Suggestions, feedback and improvements are always welcome. Feel free to explore the project and share ideas for making it better.
-
-<div align="center">
-
 ## 📄 License
 </div>
 
 - This project is available for educational and learning purposes.
 - See [LICENSE](https://github.com/vaibhsh17/Quick-Master-Calculator/blob/main/LICENSE) for more details.
+
+<div align="center">
+
+## 🤝 Contributions
+</div>
+
+Suggestions, feedback and improvements are always welcome. Feel free to explore the project and share ideas for making it better.
 
 <div align="center">
 
