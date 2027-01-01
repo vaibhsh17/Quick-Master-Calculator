@@ -119,7 +119,7 @@ Quick-Master-Calculator/
 - Memory functions allow users to store, recall, add, and subtract values.
 - DEG and RAD modes control how trigonometric functions interpret angles.
 
-💡 Project Motivation
+💡 **Project Motivation**
 
 Quick Master Calculator started as a learning project to explore HTML, CSS, and JavaScript beyond basic web pages. While building it, I learned how to handle user interactions, process mathematical expressions, implement scientific functions, and create responsive layouts. It represents my practical learning experience in front-end development.
 
